@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0063-unique-paths-ii) |
+| [0066-plus-one](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0067-add-binary) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0836-rectangle-overlap) |
