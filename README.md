@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0079-word-search) |
 | [0171-excel-sheet-column-number](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
+| [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
 | [0301-remove-invalid-parentheses](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0316-remove-duplicate-letters) |
 | [0392-is-subsequence](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0392-is-subsequence) |
@@ -512,4 +513,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0785-is-graph-bipartite) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
