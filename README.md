@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0543-diameter-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0210-course-schedule-ii) |
 | [0463-island-perimeter](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0463-island-perimeter) |
+| [0543-diameter-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0695-max-area-of-island) |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0543-diameter-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Hash Table
 |  |
@@ -494,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0543-diameter-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 ## Database
 |  |
 | ------- |
