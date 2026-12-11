@@ -11,22 +11,21 @@
  */
 class Solution {
 public:
-    int findBottomLeftValue(TreeNode* root) {
-        queue<TreeNode*>qu;
-        int bottomleft;
-        qu.push(root);
-        while(!qu.empty()){
-            TreeNode*node=qu.front();
-            qu.pop();
-            bottomleft=node->val;
-            if(node->right){
-                qu.push(node->right);
-            }
-            if(node->left){
-                qu.push(node->left);
+ int maxdepth;
+ int bottomleft;
+   void dfs(TreeNode* root,int currdepth){
+    if(root==NULL)return;
+    if(currdepth>maxdepth){
+        maxdepth=currdepth;
+        bottomleft=root->val;
+    }
+    dfs(root->left,currdepth+1);
+    dfs(root->right,currdepth+1);
 
-            }
-        }
+   }
+    int findBottomLeftValue(TreeNode* root) {
+        maxdepth=-1;
+        dfs(root,0);
         return bottomleft;
         
     }
