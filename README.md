@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1844-replace-all-digits-with-characters](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2409-count-days-spent-together) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
