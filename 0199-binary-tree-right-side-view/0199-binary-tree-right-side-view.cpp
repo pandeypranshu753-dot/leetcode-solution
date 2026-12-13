@@ -11,18 +11,23 @@
  */
 class Solution {
 public:
-  //dfs
-  void preorder(TreeNode* root,int level, vector<int>&result){
-    if(root==NULL)return;
-    if(level>result.size()){
-        result.push_back(root->val);
-    }
-    preorder(root->right,level+1,result);
-    preorder(root->left,level+1,result);
-  }
+    //bfs
     vector<int> rightSideView(TreeNode* root) {
+        if(root==NULL)return{};
         vector<int>result;
-        preorder(root,1,result);
+        queue<TreeNode*>qu;
+        qu.push(root);
+        while(!qu.empty()){
+            int n=qu.size();
+            TreeNode*node=NULL;
+            while(n--){
+                node=qu.front();
+                qu.pop();
+                if(node->left)qu.push(node->left);
+                if(node->right)qu.push(node->right);
+            }
+            result.push_back(node->val);
+        }
         return result;
         
     }
