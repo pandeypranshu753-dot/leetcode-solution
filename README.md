@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3417-zigzag-grid-traversal-with-skip](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0067-add-binary) |
 | [0844-backspace-string-compare](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [2295-replace-elements-in-an-array](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2295-replace-elements-in-an-array) |
+| [3417-zigzag-grid-traversal-with-skip](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1905-count-sub-islands](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1905-count-sub-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1992-find-all-groups-of-farmland) |
+| [3417-zigzag-grid-traversal-with-skip](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Graph Theory
