@@ -16,7 +16,8 @@ public:
         qu.push(root);
         bool past=false;
         while(!qu.empty()){
-            //int n=qu.size();
+            int n=qu.size();
+            while(n--){
             
                 TreeNode*node=qu.front();
                 qu.pop();
@@ -32,6 +33,7 @@ public:
                 qu.push(node->left);
                 qu.push(node->right);
                 
+            }
             }
         }
         return true;
