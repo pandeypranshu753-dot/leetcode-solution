@@ -5,7 +5,7 @@ public:
         long long sum=0;
         for(int i=0;i<n;i++){
             int lo=nums[i],hi=nums[i];
-            for(int j=i+1;j<n;j++){
+            for(int j=i;j<n;j++){
                // int diff=(nums[j]-nums[i]);
                lo=min(lo,nums[j]);
                hi=max(hi,nums[j]);
