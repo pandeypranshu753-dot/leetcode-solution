@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0513-find-bottom-left-tree-value) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0463-island-perimeter) |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0199-binary-tree-right-side-view) |
+| [0226-invert-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0513-find-bottom-left-tree-value) |
@@ -427,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0322-coin-change) |
 | [0404-sum-of-left-leaves](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0404-sum-of-left-leaves) |
