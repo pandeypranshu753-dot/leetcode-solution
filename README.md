@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0662-maximum-width-of-binary-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1302-deepest-leaves-sum) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0662-maximum-width-of-binary-tree) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1302-deepest-leaves-sum](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1302-deepest-leaves-sum) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -439,6 +441,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0841-keys-and-rooms) |
+| [0958-check-completeness-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [1034-coloring-a-border](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1034-coloring-a-border) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1254-number-of-closed-islands](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/1254-number-of-closed-islands) |
