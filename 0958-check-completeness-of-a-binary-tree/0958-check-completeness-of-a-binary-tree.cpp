@@ -11,31 +11,20 @@
  */
 class Solution {
 public:
+    int countN(TreeNode* root){
+        if(root==NULL)return 0;
+        return 1+countN(root->left)+countN(root->right);
+    }
+    bool dfs(TreeNode* root,int i,int totalNodes){
+        if(root==NULL)return true;
+        if(i>totalNodes)return false;
+       return dfs(root->left,2*i,totalNodes)&&
+        dfs(root->right,2*i+1,totalNodes);
+    }
     bool isCompleteTree(TreeNode* root) {
-        queue<TreeNode*>qu;
-        qu.push(root);
-        bool past=false;
-        while(!qu.empty()){
-            int n=qu.size();
-            while(n--){
-            
-                TreeNode*node=qu.front();
-                qu.pop();
-                if(node==NULL){
-                    past=true;
-                }
-                else{
-                    if(past==true){
-                        return false;
-                    }
-
-                
-                qu.push(node->left);
-                qu.push(node->right);
-                
-            }
-            }
-        }
-        return true;
+        int totalNodes=countN(root);
+        int i=1;
+        return dfs(root,i,totalNodes);
+        
     }
 };
