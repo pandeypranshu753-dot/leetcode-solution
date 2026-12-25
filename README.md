@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
 | [0213-house-robber-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0213-house-robber-ii) |
 | [0216-combination-sum-iii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0216-combination-sum-iii) |
 | [0303-range-sum-query-immutable](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0303-range-sum-query-immutable) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
+| [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
 | [0371-sum-of-two-integers](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0371-sum-of-two-integers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0672-bulb-switcher-ii) |
@@ -635,6 +637,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3886-sum-of-sortable-integers](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3886-sum-of-sortable-integers) |
@@ -711,6 +714,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Graph Coloring
 |  |
@@ -787,4 +791,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
