@@ -1,51 +1,37 @@
 class Solution {
 public:
+   vector<int>parent;
+   int component;
+    int find(int x){
+        if(parent[x]==x)return x;
+        return parent[x]=find(parent[x]);
+    }
+     bool Union(int p,int c){
+        if(find(p)==c)return false;
+        if(find(c)!=c)return false;
+        parent[c]=p;
+        component--;
+        return true;
+     }
     bool validateBinaryTreeNodes(int n, vector<int>& leftChild, vector<int>& rightChild) {
-        unordered_map<int,vector<int>>adj;
-        unordered_map<int,int>c_to_p;
+        parent.resize(n);
+        component=n;
+        for(int i=0;i<n;i++){
+            parent[i]=i;
+        }
         for(int i=0;i<n;i++){
             int node=i;
             int leftc=leftChild[i];
             int rightc=rightChild[i];
-        
-        if(leftc!=-1){
-            adj[node].push_back(leftc);
-            if(c_to_p.find(leftc)!=c_to_p.end())return false;
-            c_to_p[leftc]=node;
-        }
-        if(rightc!=-1){
-            adj[node].push_back(rightc);
-            if(c_to_p.find(rightc)!=c_to_p.end())return false;
-           c_to_p[rightc] =node;
-        }
-        }
-        int root=-1;
-        for(int i=0;i<n;i++){
-            if(c_to_p.find(i)==c_to_p.end()){
-                if(root!=-1)return false;
-                root=i;
+            if(leftc!=-1 && Union(node,leftc)==false){
+                return false;
+            }
+            if(rightc!=-1 && Union(node,rightc)==false){
+                return false;
             }
         }
-        if(root==-1)return false;
-        //bfs
-        int count=0;
-        queue<int>qu;
-        vector<bool>visited(n,false);
-        qu.push(root);
-        visited[root]=true;
-        count=1;
-        while(!qu.empty()){
-            int node=qu.front();
-            qu.pop();
-            for(int & v:adj[node]){
-                if(!visited[v]){
-                    visited[v]=true;
-                    count++;
-                    qu.push(v);
-                }
-            }
-        }
-        return count==n;
+        return component==1;
+
         
     }
 };
