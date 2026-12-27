@@ -383,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
+| [0223-rectangle-area](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0223-rectangle-area) |
 | [0371-sum-of-two-integers](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0371-sum-of-two-integers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0672-bulb-switcher-ii) |
@@ -398,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0223-rectangle-area](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0223-rectangle-area) |
 | [0836-rectangle-overlap](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0836-rectangle-overlap) |
 ## Monotonic Stack
 |  |
