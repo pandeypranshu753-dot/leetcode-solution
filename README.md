@@ -381,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
+| [0172-factorial-trailing-zeroes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
 | [0371-sum-of-two-integers](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0371-sum-of-two-integers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
