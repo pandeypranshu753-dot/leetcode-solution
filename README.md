@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0171-excel-sheet-column-number) |
 | [0214-shortest-palindrome](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0214-shortest-palindrome) |
+| [0224-basic-calculator](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0224-basic-calculator) |
 | [0257-binary-tree-paths](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0257-binary-tree-paths) |
 | [0301-remove-invalid-parentheses](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0301-remove-invalid-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0316-remove-duplicate-letters) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0145-binary-tree-postorder-traversal) |
+| [0224-basic-calculator](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0224-basic-calculator) |
 | [0316-remove-duplicate-letters](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0316-remove-duplicate-letters) |
 | [0678-valid-parenthesis-string](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0739-daily-temperatures) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0172-factorial-trailing-zeroes) |
 | [0204-count-primes](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0204-count-primes) |
 | [0223-rectangle-area](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0223-rectangle-area) |
+| [0224-basic-calculator](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0224-basic-calculator) |
 | [0371-sum-of-two-integers](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0371-sum-of-two-integers) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0672-bulb-switcher-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0672-bulb-switcher-ii) |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0024-swap-nodes-in-pairs) |
+| [0224-basic-calculator](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0224-basic-calculator) |
 ## Bit Manipulation
 |  |
 | ------- |
