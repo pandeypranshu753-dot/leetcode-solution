@@ -1,26 +1,14 @@
 class Solution {
 public:
-    //int count=0;
-     int solve(int start,int end){
-        if(start>=end){
-            //count++;
-            return 1;
-        }
-        int count=0;
-        for(int i=start;i<=end;i++){
-            int left=
-            solve(start,i-1);
-            int right=
-            solve(i+1,end);
-            count+=left*right;
-        }
-        return count;
-     }
     int numTrees(int n) {
-     //   count=0;
-      return  solve(1,n);
-     //   return count;
-
+        vector<int>dp(n+1,0);
+        dp[0]=1;
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=i;j++){
+                dp[i]+=dp[j-1]*dp[i-j];
+            }
+        }
+        return dp[n];
         
     }
 };
