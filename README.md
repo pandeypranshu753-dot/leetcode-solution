@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0102-binary-tree-level-order-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0102-binary-tree-level-order-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0104-maximum-depth-of-binary-tree) |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0090-subsets-ii) |
+| [0095-unique-binary-search-trees-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0257-binary-tree-paths) |
@@ -609,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0072-edit-distance) |
+| [0095-unique-binary-search-trees-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0120-triangle](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0120-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0198-house-robber) |
@@ -803,6 +807,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0095-unique-binary-search-trees-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/pandeypranshu753-dot/leetcode-solution/tree/master/0230-kth-smallest-element-in-a-bst) |
