@@ -11,33 +11,30 @@
  */
 class Solution {
 public:
-    vector<int> getAllElements(TreeNode* root1, TreeNode* root2) {
-        
-        queue<TreeNode*>qu;
-        queue<TreeNode*>q;
-       if(root1) qu.push(root1);
-       if(root2) q.push(root2);
-        vector<int>ans;
-        while(!qu.empty()){
-            TreeNode*node=qu.front();
-            qu.pop();
-            
-            ans.push_back(node->val);
-            
-            if(node->left)qu.push(node->left);
-            if(node->right)qu.push(node->right);
-            
-        }
-        while(!q.empty()){
-            TreeNode*n=q.front();
-            q.pop();
-            ans.push_back(n->val);
-            if(n->left)q.push(n->left);
-            if(n->right)q.push(n->right);
+    void inorder(TreeNode*root,vector<int>&v){
+        if(!root)return ;
+        inorder(root->left,v);
+        v.push_back(root->val);
+        inorder(root->right,v);
 
+    }
+    vector<int> getAllElements(TreeNode* root1, TreeNode* root2) {
+       // if(!root)return;
+        vector<int>v1,v2,ans;
+        inorder(root1,v1);
+        inorder(root2,v2);
+        int i=0,j=0;
+        while(i<v1.size()&&j<v2.size()){
+            if(v1[i]>=v2[j])ans.push_back(v2[j++]);
+            else ans.push_back(v1[i++]);
         }
-         sort(ans.begin(),ans.end());
-         return ans;
+        while(i<v1.size()){
+            ans.push_back(v1[i++]);
+        }
+        while(j<v2.size()){
+            ans.push_back(v2[j++]);
+        }
+        return ans;
         
     }
 };
