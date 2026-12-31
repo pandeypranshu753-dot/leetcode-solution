@@ -5,8 +5,8 @@ public:
         int b=edges[0][1];
         int c=edges[1][0];
         int d=edges[1][1];
-        if(c==a||c==b)return c;
-        else return d;
+        if(a==c||a==d)return a;
+        else return b;
         
     }
 };
